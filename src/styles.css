@@ -39,7 +39,7 @@ html:has(body.lock-scroll) {
 }
 
 .shutter {
-	width: 20vw;
+	width: 20.1vw;
 	height: 50vh;
 
 	background-color: black;
@@ -152,7 +152,7 @@ html:has(body.lock-scroll) {
 }
 
 .click-hint {
-		max-width: 10rem;
+	max-width: 10rem;
 
     position: absolute;
     top: 41%;
@@ -160,6 +160,7 @@ html:has(body.lock-scroll) {
 
     display: flex;
     align-items: center;
+    justify-content: center;
 
     font-family: 'Orbitron', sans-serif;
     font-size: 12px;
@@ -262,9 +263,9 @@ html:has(body.lock-scroll) {
 	height: 100%;
 	width: 100%;
 
-	border-radius: 50%;
-	border: 3px solid #FFFFFF;
-	box-shadow: 2px 2px 4px black;
+	border-radius: 0%;
+	/*border: 1px solid #FFFFFF;*/
+	/*box-shadow: 2px 2px 4px black;*/
 
 	object-fit: cover;
 }
